@@ -1,59 +1,55 @@
-# 🏷️ ߞߟߋ߬ߣߊ ߕߜߐߥߎ߬ ߕߊ߰ߡߊߛߌߢߍ ߒߞߏ ߛߍߓߍ߲ߠߌ ߟߊ߫ : `'...'`
-# 🏷️ Marquage optionnel des noms propres en écriture N'Ko : `'...'`
+# Proposition pour marquer les noms propres en écriture N'Ko
 
-<br>
+## L'essentiel de la proposition
 
-## 💡 ߤߊߞߌߟߌߣߊ / La proposition
+### Français
 
-ߛߍߓߍ߲ߘߋ߲ߓߊ ߕߍ߫ ߒߞߏ ߟߊ߫. ߞߟߋ߬ߣߊ ߕߜߐߥߎ߬ ߕߊ߰ߡߊߛߌߢߍ ߕߍ߫ ߥߊ߬ߖߌ߬ߓߌ ߦߋ߫ ߣߌ߫ ߞߎߡߊ ߞߐߣߐߣߊ ߓߍ߫ ߊ߬ ߦߌ߬ߙߊ. ߣߌ߫ ߛߍߓߍ߲ߠߌߞߍߟߊ ߓߍ߫ ߊ߬ ߝߍ߬ ߞߊ߬ ߞߟߋ߬ߣߊ ߕߜߐ ߦߌ߬ߙߊ ߞߊ߬ ߜߍ߬ (ߡߜߐ߬ ߕߜߐߥߎ߬߸ ߘߎ߬ߜߎߥߎ߬߸ ߖߡߊ߬ߣߊߥߎ߬߸ ߖߍ߬ߞߎߟߎߥߎ߬)߸ ߊ߲ ߓߍ߫ ߢߌߣߌ ߞߊ߬ ߊ߬ ߓߌ߬ߟߊ ߕߊ߰ߡߊߛߌߢߍ ߣߌ߲߬ߥߎ߬ ߗߍߡߊ : **`'...'`** (*single quotes*).
+Il n'y a pas de majuscules en écriture N'Ko. Quand le contexte suffit, il n'est pas nécessaire de marquer les noms propres. Mais lorsqu'on souhaite les distinguer clairement, par exemple pour éviter une confusion avec un mot courant, nous proposons de les encadrer avec des guillemets simples droits `'...'`.
 
-ߊ߬ ߕߍ߫ ߛߍߓߍ߲ߘߋ߲ߥߎ߬ ߝߍ߲ ߦߍ߬ߟߍߡߊ߸ ߊ߬ ߕߍ߫ ߞߊ߲ߡߊߛߙߋߥߎ߬ ߝߍ߲ ߗߌ߬߸ ߊ߬ ߓߍ߫ ߕߟߋ߬ߝߐߣߌ ߣߌ߫ ߕߟߋ߬ߓߊ߮ ߓߍ߯ ߞߊ߲߬.
+### Bamanankan
 
-> Il n'y a pas de majuscules en N'Ko. **Le marquage visuel des noms propres est facultatif** lorsque le contexte suffit.
->
-> Lorsqu'un auteur ou un outil souhaite démarquer explicitement un nom propre (risque d'ambiguïté, nom étranger, titre, indexation), nous proposons de l'encadrer avec des **guillemets simples droits (*single quotes*) `'...'`**.
->
-> ✅ Ce signe ne modifie aucune lettre, ne casse aucun ton, et est disponible sur tous les claviers (téléphones et ordinateurs).
+Sɛ́bɛndenba tɛ́ N'Ko lá. Ní sɛ́bɛnnikɛla bɛ́ à fɛ̀ kà mɔ̀gɔ tɔ́gɔ, dùgu tɔ́gɔ wàlima jàmana tɔ́gɔ yìra kà gɛ̀, àn bɛ́ ɲíni kà à bìla `'...'` cɛ́ma.
 
-<br>
+### ߒߞߏ
+
+ߛߍߓߍ߲ߘߋ߲ߓߊ ߕߍ߫ ߒߞߏ ߟߊ߫. ߣߌ߫ ߛߍߓߍ߲ߠߌߞߍߟߊ ߓߍ߫ ߊ߬ ߝߍ߬ ߞߊ߬ ߡߜߐ߬ ߕߜߐ߸ ߘߎ߬ߜߎ ߕߜߐ ߥߊ߬ߟߌ߬ߡߊ ߖߊ߬ߡߊߣߊ ߕߜߐ ߦߌ߬ߙߊ ߞߊ߬ ߜߍ߬߸ ߊ߲߬ ߓߍ߫ ߢߌߣߌ ߞߊ߬ ߊ߬ ߓߌ߬ߟߊ `'...'` ߗߍߡߊ.
 
 ---
 
-<br>
+## 1. Une convention simple et facultative
 
-## ✨ ߟߊߒߡߊߥߎ߬ / Exemples
+Dans un texte courant, le contexte permet souvent de reconnaître un prénom, une ville ou un pays. Le marquage reste donc entièrement facultatif.
 
-| ߒߞߏ (N'Ko) | Français |
+En revanche, dans certains cas, un repère visuel aide beaucoup le lecteur :
+
+- Un nom propre qui ressemble à un verbe ou à un nom commun.
+- Un nom étranger peu connu des lecteurs.
+- Un titre d'article, une annonce, une carte ou un annuaire.
+
+Dans ces situations, encadrer le nom avec **`'...'`** permet de le repérer au premier coup d'œil, sans modifier aucune lettre ni aucun ton N'Ko.
+
+---
+
+## 2. Exemples concrets
+
+| ߒߞߏ | Français |
 | :--- | :--- |
-| ߒߠߋ߮ ߕߙߌ `'ߡߊ߬ߙߊ'` ߦߋ߫ ߒ ߘߋ߲ ߡߊ߬ߙߊ. | Mon ami `'Mara'` a gardé/élevé mon enfant. *(distingue le nom `'Màra'` du verbe `màra`)* |
+| ߒߠߋ߮ ߕߙߌ `'ߡߊ߬ߙߊ'` ߦߋ߫ ߒ ߘߋ߲ ߡߊ߬ߙߊ. | Mon ami `'Mara'` a élevé mon enfant. Ici le prénom `'Mara'` se distingue immédiatement du verbe *màra*. |
 | `'ߓߡߊ߬ߞߐ߫'` ߦߋ߫ `'ߡߊ߬ߟߌ߬'` ߞߎ߲߬ߓߊ߬ߘߎ߮ ߦߋ߫. | `'Bamako'` est la capitale du `'Mali'`. |
 | `'ߛߟߌߝ߭ߍ߲'` ߓߍ߫ ߓߊ߯ߙߊ ߞߍ߫ `'ߡߊ߬ߟߌ߬ߖߐߓ'` ߟߊ߫. | `'Sylvain'` travaille sur `'Malijob'`. |
 | `'ߊ߫ߡߌ߬ ߕߊ߬ߙߊ߬ߥߟߋ'` ߓߍ߫ ߕߊ߯ `'ߟߌ߬ߦߐ߲߫'`. | `'Ami Traoré'` va à `'Lyon'`. |
 
-<br>
-
 ---
 
-<br>
+## 3. Pourquoi choisir `'...'` plutôt qu'un autre signe ?
 
-## 🤔 ߡߎ߲߬ ߣߊ `'...'` ߞߊ߬ ߝߌ߬ߛߊ ߕߐ߬ߥߎ߬ ߦߋ߫ ؟ / Pourquoi `'...'` plutôt que les autres ?
+- **Disponible partout** : le guillemet simple droit `'` existe sur tous les claviers de téléphones et d'ordinateurs, sans manipulation compliquée.
+- **Respectueux de l'écriture N'Ko** : il ne touche ni aux lettres ni aux marques de tons.
+- **Clair pour tout le monde** : il se repère facilement à la lecture.
 
-- ✅ **`'...'` (*single quotes* droits)**
-  - Présent nativement sur **tous les claviers** (Android, iOS, Windows, macOS, Linux) sans raccourci complexe.
-  - Ne modifie aucune lettre ni aucun ton N'Ko.
-  - Facilement reconnaissable par les humains comme par les outils informatiques.
+Voici pourquoi d'autres signes posent problème :
 
-- ❌ **`ߊ߫` (ߞߊ߲ߡߊߛߙߋ ߝߌ߬ߟߊ / double accentuation)**
-  ߊ߬ ߓߍ߫ ߢߊ߬ߜߊߡߌ ߞߊ߲ߡߊߛߙߋߥߎ߬ ߟߊ߫߸ ߊ߬ ߕߍ߫ ߛߍߓߍ߲ ߞߊ߬ ߢߍ߬ ߛߍߓߍ߲ߘߋ߲ߥߎ߬ ߞߊ߲߬.
-  *Se confond avec les tons et s'affiche mal sur les consonnes ou voyelles déjà accentuées.*
-
-- ❌ **`*...*` ߣߌ߫ `<...>`**
-  ߕߟߋ߬ߓߊ߮ ߣߌ߫ ⁦WhatsApp⁩ ߓߍ߫ ߎ߬ߥߎ߬ ߕߊ߯ ߓߊ߯ߙߊ ߥߙߍ ߟߊ߫.
-  *Déjà utilisés par les ordinateurs, le web (HTML/Markdown) et WhatsApp.*
-
-- ❌ **`"..."`**
-  ߊ߬ ߓߍ߫ ߞߍ߫ ߡߜߐ߬ߥߎ߬ ߞߊ߫ ߞߎߡߊ ߝߐߟߋ߲ߥߎ߬ ߟߊ߫ ߞߊ߬ߓߊ߲߬.
-  *Déjà réservé aux citations et dialogues.*
-
-- ❌ **`‹...›` (guillemets simples en chevron)**
-  *Difficile à saisir sur la majorité des claviers mobiles et ordinateurs sans outil de conversion.*
+- **Doubler un accent sur la première lettre** : cela se confond avec les tons et s'affiche mal sur les lettres déjà accentuées.
+- **Utiliser `*...*` ou `<...>`** : ces signes servent déjà à la mise en forme sur les téléphones, le web et les messageries comme WhatsApp.
+- **Utiliser `"..."`** : les guillemets doubles sont déjà réservés aux citations et aux dialogues.
+- **Utiliser `‹...›`** : ces chevrons sont difficiles à taper sur la plupart des claviers mobiles.

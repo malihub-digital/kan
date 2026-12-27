@@ -1,72 +1,85 @@
-# Norme Officielle : Bamanankan en N'Ko (Standard Mali — Malijob & Nakobio)
+# Proposition pour écrire le bambara du Mali en N'Ko
 
-> **Philosophie** : Écrire un **N'Ko naturellement compris au Mali** en combinant :
-> 1. **La grammaire, la syntaxe et les marques morphologiques du bambara malien** (Standard Mali, aligné sur l'usage naturellement parlé au Mali).
-> 2. **La richesse lexicale et les tons natifs des dictionnaires N'Ko** (base locale `nko_lexicon.sqlite` — 93 883 entrées), sans franciser le lexique et sans altérer les tons d'origine.
+## L'essentiel de la proposition
 
----
+### Français
 
-## 1. Marques prédicatives (Auxiliaires TAM) — Normalisées Mali
+Nous proposons d'écrire le N'Ko tel que le bambara se parle naturellement au Mali. La grammaire, les pronoms et le pluriel suivent l'usage malien courant, tout en gardant la richesse du vocabulaire et des tons propres au N'Ko. Cette approche ouverte vise à rendre les textes immédiatement compréhensibles par tous les lecteurs maliens.
 
-| Fonction | Forme officielle | Remarque / Nuance |
-|---|---|---|
-| Inaccompli affirmatif (général/habituel) | `ߓߍ߫` | Normalisé (plutôt que `ߓߌ߫` oral) |
-| Inaccompli négatif (général/habituel) | `ߕߍ߫` | Normalisé (plutôt que `ߕߌ߫` oral) |
-| **Progressif (« en ce moment »)** | `ߓߍ߫ ... ߟߊ߫/ߠߊ߫` · `ߕߍ߫ ... ߟߊ߫/ߠߊ߫` | Nuance aspectuelle : *« en train de »* (ex. `ߊ߬ ߕߍ߫ ߡߊ߲߬ߜ߭ߏ ߝߋ߰ߙߋ ߟߊ߫` = *« en ce moment »* vs sans `ߟߊ߫` = général) |
-| Futur affirmatif / négatif | `ߓߍߣߊ߬` / `ߕߍߣߊ߬` | Normalisé (exclure *Kángbɛ* `ߘߌ߫`) |
-| Accompli transitif affirmatif / négatif | `ߦߋ߫` / `ߡߊ߫` | — |
-| Accompli intransitif | `-ߙߊ߫` / `-ߟߊ߫` / `-ߠߊ߫` | Exclure *Kángbɛ* `ߓߘߊ` |
-| Infinitif / subjonctif affirmatif | `ߞߊ߬` | — |
-| Subjonctif négatif (prohibitif) | `ߞߊߣߊ߬` | — |
-| Copule & focalisateur | `ߦߋ߫` (`ߧߋ߫` après nasale) · `ߘߋ߬` | Exclure *Kángbɛ* `ߟߋ߬` ; conserver la mutation `ߦߋ߫ → ߧߋ߫` après nasale (`ߊ߲ ߧߋ߫`) |
-| Passé | `ߕߎ߲߬` | `ߕߎ߲߬ ߓߍ߫`, `ߕߎ߲߬ ߕߍ߫` |
+### Bamanankan
+
+Àn bɛ́ ɲíni kà N'Ko sɛ́bɛn kà bɛ̀n nì bamanankan fɔ́cogo yé Màli kɔ́nɔ. Kán sàriya, tɔ́gɔnɔrɔw nì cáyali bɛ́ tàa nì Màli fɔ́cogo yé, kà N'Ko dàɲɛw nì kánmaserew màra.
+
+### ߒߞߏ
+
+ߊ߲ ߓߍ߫ ߢߌߣߌ ߞߊ߬ ߒߞߏ ߛߍߓߍ߲ ߞߊ߬ ߓߍ߲߬ ߣߌ߬ ߓߡߊߣߊߞߊ߲ ߝߐߗߏߜߏ ߦߋ߫ ߡߊ߬ߟߌ ߞߣߐ߫. ߞߊ߲ ߛߊ߬ߙߌߦߊ߸ ߕߐߜߐߣߐߙߐߥߎ߬ ߣߌ߬ ߗߊߦߊߟߌ ߓߍ߫ ߕߊ߰ ߣߌ߬ ߡߊ߬ߟߌ ߝߐߗߏߜߏ ߦߋ߫߸ ߞߊ߬ ߒߞߏ ߘߊ߬ߢߍߥߎ߬ ߣߌ߬ ߞߊ߲ߡߊߛߋߙߋߥߎ߬ ߡߊ߬ߙߊ.
 
 ---
 
-## 2. Pluriel nominal (Standard Mali)
+## 1. Marques verbales adaptées au bambara du Mali
 
-- **Règle absolue** : Le pluriel nominal en Bamanankan-N'Ko s’écrit **`-ߥߎ߬`** (`-wù`, ton bas, soudé au nom) — et **non** `ߟߎ߬`/`ߠߎ߬` (*Kángbɛ*), ni `-ߎ` seul, ni `-ߥ` seul.
-- **Exemples** : `ߡߏ߬ߛߏߥߎ߬` (*mùsow*), `ߓߊ߯ߙߊߥߎ߬` (*báaraw*), `ߝߊ߬ߛߏ߬ߞߊ߲ߥߎ߬` (*fàsokànw*), `ߓߊߘߋ߲ߥߎ߬` (*bádenw*), `ߒߞߏ߫ ߕߐ߲ߥߎ߬`.
+Pour que la lecture reste naturelle au Mali, nous proposons d'utiliser les marques verbales du bambara courant plutôt que les formes régionales moins familières.
 
----
-
-## 3. Pronoms personnels & démonstratifs
-
-| Personne | Forme officielle | Usage |
-|---|---|---|
-| 1SG | `ߒ` | Standard (`ߒ ߓߍ߫`) |
-| 2SG | `ߌ` | Standard (`ߌ ߓߍ߫`) |
-| 3SG | `ߊ߬` | Standard (`ߊ߬ ߓߍ߫`) |
-| 1PL | `ߊ߲` (bref) · `ߊ߲ߥߎ߬` / `ߊ߲ߥߎ߫` (emphatique/autonome) | `ߊ߲ ߞߊ߫`, `ߊ߲ߥߎ߬ ߓߍ߫` |
-| 2PL | `ߊߥߎ߫` | Exclure *Kángbɛ* `ߊߟߎ߫` |
-| 3PL | `ߎ߬ߥߎ߬` | Exclure *Kángbɛ* `ߊ߬ߟߎ߬` |
-| Démonstratifs | `ߣߌ߲߬` (proche) · `ߏ߬` (anaphorique) | — |
+| Temps ou aspect | Forme proposée | Exemple et nuance |
+| :--- | :--- | :--- |
+| Présent et habituel affirmatif | `ߓߍ߫` | Préféré à la forme orale `ߓߌ߫` |
+| Présent et habituel négatif | `ߕߍ߫` | Préféré à la forme orale `ߕߌ߫` |
+| Action en cours | `ߓߍ߫ ... ߟߊ߫` · `ߕߍ߫ ... ߟߊ߫` | Exprime « en train de », avec `ߠߊ߫` après une voyelle nasale |
+| Futur affirmatif et négatif | `ߓߍߣߊ߬` / `ߕߍߣߊ߬` | Forme naturelle du bambara malien |
+| Passé accompli transitif | `ߦߋ߫` / `ߡߊ߫` | Usage courant en bambara |
+| Passé accompli intransitif | `-ߙߊ߫` / `-ߟߊ߫` / `-ߠߊ߫` | Suffixe verbal habituel au Mali |
+| Infinitif et subjonctif | `ߞߊ߬` / `ߞߊߣߊ߬` | Affirmatif et négatif |
+| Copule et mise en relief | `ߦߋ߫` / `ߧߋ߫` · `ߘߋ߬` | `ߦߋ߫` devient `ߧߋ߫` après une nasale, comme dans `ߊ߲ ߧߋ߫` |
+| Passé reculé | `ߕߎ߲߬` | Utilisé dans `ߕߎ߲߬ ߓߍ߫` et `ߕߎ߲߬ ߕߍ߫` |
 
 ---
 
-## 4. Possessif & Postpositions
+## 2. Le pluriel des noms
 
-- **Possessif aliénable** : **`ߞߊ߫`** (*ka*, purement bambara : `ߊ߲ ߞߊ߫ ߓߊ߯ߙߊ`, `ߎ߬ߥߎ߬ ߞߊ߫ ߣߊ߬ߝߟߏ`), et non `ߟߊ߫` (*Kángbɛ*).
-- **Postposition locative/instrumentale** : **`ߟߊ߫`**, avec assimilation nasale N'Ko **`ߠߊ߫`** après une voyelle nasale (`ߓߡߊߣߊߞߊ߲ ߠߊ߫`, `ߣߌ߲߬ ߠߊ߫`).
-- **Autres postpositions** : `ߞߣߐ߫` (dans), `ߞߊ߲߬` (sur), `ߝߍ߬` (avec/chez), `ߓߟߏ߫` (par/chez), `ߡߊ߬` (à), `ߘߐ߫` (dans/en), `ߞߐ߫` (après), `ߗߍ߫` (entre).
+Nous proposons d'écrire le pluriel avec le suffixe **`-ߥߎ߬`**, soudé à la fin du nom, conformément à la prononciation du bambara malien.
 
----
-
-## 5. Phonologie (`/g/` bambara) & Lexique N'Ko
-
-- **`/g/` intervocalique bambara** : Adopter la convention **`ߜ`** + syncope vocalique *gbàralí* pour les mots bambara courants : `ߡߜߐ߬` (*mɔ̀gɔ*), `ߕߜߐ` (*tɔ́gɔ*), `ߗߜߏ` (*cógo*), `ߛߜߌ߬` (*sìgi*), `ߥߛߊ߬ߓߜߊ߬ߦߊ` (*wàsabagaya*), `ߓߘߟߊߓߜߎ߫` (*Badalabugu*).
-- **Lexique technique, moderne, agricole, numérique & administratif** : Puiser **en priorité dans `nko_lexicon.sqlite` (93 883 entrées)** et **conserver intacts les mots et leurs tons natifs** (`ߕߟߋ߬ߓߊ߮`, `ߖߊ߬ߥߏ߬ߘߊ`, `ߛߍ߬ߣߍ`, `ߞߍ߲ߘߍߦߊ`, `ߓߊ߯ߙߊߘߋ߲ߧߊ ߛߊ߬ߙߌ߬ߦߊ`). **Ne pas franciser** un terme quand un équivalent N'Ko existe.
-- **Normalisation Unicode** : NFC strict, plage `U+07C0–U+07FF`, élisions `ߴ`/`ߵ`, virgule N'Ko `߸`, chiffres N'Ko `߀–߉`.
+- `ߡߏ߬ߛߏߥߎ߬` : les femmes
+- `ߓߊ߯ߙߊߥߎ߬` : les travaux
+- `ߝߊ߬ߛߏ߬ߞߊ߲ߥߎ߬` : les langues nationales
+- `ߓߊߘߋ߲ߥߎ߬` : les parents et proches
+- `ߒߞߏ߫ ߕߐ߲ߥߎ߬` : les associations N'Ko
 
 ---
 
-## 6. Règle spéciale : Montants d'argent (FCFA / `dɔrɔmɛ`) & BiDi
+## 3. Les pronoms personnels et démonstratifs
 
-> [!IMPORTANT]
-> En bambara parlé, l’argent se compte traditionnellement en **base 5 (`dɔrɔmɛ` / `ߘߐ߬ߙߐ߬ߡߍ` : 1 `dɔrɔmɛ` = 5 FCFA)**, ce qui crée un risque majeur de confusion sur les salaires, prix et budgets (Malijob, Nakobio).
+| Personne | Forme proposée | Exemple d'usage |
+| :--- | :--- | :--- |
+| Je | `ߒ` | `ߒ ߓߍ߫` |
+| Tu | `ߌ` | `ߌ ߓߍ߫` |
+| Il ou elle | `ߊ߬` | `ߊ߬ ߓߍ߫` |
+| Nous | `ߊ߲` · `ߊ߲ߥߎ߬` | `ߊ߲ ߞߊ߫`, `ߊ߲ߥߎ߬ ߓߍ߫` |
+| Vous | `ߊߥߎ߫` | Forme courante au Mali |
+| Ils ou elles | `ߎ߬ߥߎ߬` | Forme courante au Mali |
+| Démonstratifs | `ߣߌ߲߬` · `ߏ߬` | « ceci » et « cela » |
 
-**Règle obligatoire** :
-1. Exprimer le montant en N'Ko (en `ߛߍߝߊ` / FCFA ou en `ߘߐ߬ߙߐ߬ߡߍ` selon le contexte naturel).
-2. **Toujours doubler le montant entre parenthèses en français / FCFA** pour lever toute ambiguïté.
-3. **Gestion stricte du sens d'écriture (BiDi RTL ↔ LTR)** : encadrer le segment LTR entre parenthèses avec les marqueurs d'isolation Unicode **LRI (`\u2066`) ... PDI (`\u2069`)** afin que les parenthèses et les chiffres ne s’inversent jamais à l’affichage dans la phrase N'Ko (RTL).
-   - Exemple : `ߛߊ߬ߙߊ : ߛߍߝߊ ߂߅߀ ߀߀߀ (\u2066250 000 FCFA\u2069).`
+---
+
+## 4. Possessif et postpositions
+
+- **Possessif** : nous proposons **`ߞߊ߫`**, la forme naturelle du bambara, comme dans `ߊ߲ ߞߊ߫ ߓߊ߯ߙߊ` pour « notre travail » ou `ߎ߬ߥߎ߬ ߞߊ߫ ߣߊ߬ߝߟߏ` pour « leur richesse ».
+- **Postposition de lieu et de moyen** : **`ߟߊ߫`**, qui devient **`ߠߊ߫`** après une voyelle nasale, comme dans `ߓߡߊߣߊߞߊ߲ ߠߊ߫` ou `ߣߌ߲߬ ߠߊ߫`.
+- **Autres postpositions courantes** : `ߞߣߐ߫` pour « dans », `ߞߊ߲߬` pour « sur », `ߝߍ߬` pour « avec » ou « chez », `ߓߟߏ߫` pour « par », `ߡߊ߬` pour « à », `ߘߐ߫` pour « en », `ߞߐ߫` pour « après » et `ߗߍ߫` pour « entre ».
+
+---
+
+## 5. Son « g » bambara et richesse du vocabulaire N'Ko
+
+- **Le son « g » entre deux voyelles** : nous proposons d'écrire la lettre **`ߜ`** selon l'usage habituel du bambara en N'Ko. Par exemple : `ߡߜߐ߬` pour *mɔ̀gɔ*, `ߕߜߐ` pour *tɔ́gɔ*, `ߗߜߏ` pour *cógo*, `ߛߜߌ߬` pour *sìgi*, `ߓߘߟߊߓߜߎ߫` pour *Badalabugu*.
+- **Vocabulaire moderne et spécialisé** : nous proposons de privilégier les mots existants dans les grands dictionnaires N'Ko et de conserver leurs tons d'origine, plutôt que d'emprunter au français. Par exemple : `ߕߟߋ߬ߓߊ߮` pour « ordinateur », `ߖߊ߬ߥߏ߬ߘߊ` pour « entreprise », `ߛߍ߬ߣߍ` pour « agriculture », `ߞߍ߲ߘߍߦߊ` pour « santé ».
+- **Ponctuation et chiffres** : nous utilisons les signes propres au N'Ko, comme la virgule `߸`, les apostrophes d'élision `ߴ` et `ߵ`, et les chiffres N'Ko de `߀` à `߉`.
+
+---
+
+## 6. Écrire les montants d'argent sans ambiguïté
+
+En bambara parlé, on compte souvent l'argent en *dɔrɔmɛ*, où un *dɔrɔmɛ* vaut 5 FCFA. Pour éviter toute confusion sur un salaire, un prix ou un budget, nous proposons une présentation très claire :
+
+- Écrire le montant en N'Ko, en francs CFA `ߛߍߝߊ` ou en `ߘߐ߬ߙߐ߬ߡߍ` selon ce qui est le plus naturel.
+- Indiquer aussi le montant en chiffres latins et en FCFA à côté pour lever tout doute à la lecture.
+- Exemple : `ߛߊ߬ߙߊ : ߛߍߝߊ ߂߅߀ ߀߀߀` — soit 250 000 FCFA.

@@ -1,65 +1,55 @@
-# 🌍 ߞߊ߲ ߥߙߍߥߎ߬ ߡߌ߲ߠߎ߬ ߟߊ߫ ߛߍߓߍ߲ߘߋ߲ߓߊ ߕߍ߫ : ߎ߬ߥߎ߬ ߓߍ߫ ߞߟߋ߬ߣߊ ߕߜߐߥߎ߬ ߛߍߓߍ߲ ߗߏ߬ߜߏ ߘߌ߫ ؟
-# 🌍 Les autres langues sans majuscules : comment gèrent-elles les noms propres ?
+# Les noms propres dans les autres écritures sans majuscules
 
-<br>
+## L'essentiel de la proposition
 
-## 💡 ߘߊߡߌߣߊ / Introduction
+### Français
 
-ߒߞߏ ߞߍߟߋ߲ ߕߍ߫ ߛߍߓߍ߲ߠߌ ߦߋ߫ ߡߌ߲ ߠߊ߫ ߛߍߓߍ߲ߘߋ߲ߓߊ ߕߍ߫. ߞߊ߲ ߓߊߓߊ ߗߊ߬ߡߊ߲߬ ߓߍ߫ ߘߌߢߍ ߞߣߐ߫ ߡߌ߲ߠߎ߬ ߕߍ߫ ߛߍߓߍ߲ߘߋ߲ߓߊ ߞߍ߫. ߊ߲߬ ߞߊ߫ ߊ߬ ߟߊߖߍ ߎ߬ߥߎ߬ ߓߍ߫ ߊ߬ ߞߍ߫ ߗߏ߬ߜߏ ߡߌ߲.
+Le N'Ko n'est pas la seule écriture au monde à ne pas utiliser de majuscules. De très grandes langues fonctionnent ainsi au quotidien, en s'appuyant sur le contexte ou sur un signe discret pour mettre en valeur les noms propres. Ce tour d'horizon montre comment elles procèdent et éclaire nos choix pour le N'Ko.
 
-> Le N'Ko n'est pas la seule écriture sans majuscules. De très grandes langues dans le monde n'ont aucune majuscule. Voyons simplement comment elles font.
+### Bamanankan
 
-<br>
+N'Ko kèlen tɛ́ sɛ́bɛnni yé mín ná sɛ́bɛndenba tɛ́. Kán bàba càman bɛ́ dìɲɛ kɔ́nɔ mínnu tɛ́ sɛ́bɛndenba kɛ́, àn kà à làjɛ ù bɛ́ tɔ́gɔw sɛ́bɛn cógo mín.
 
----
+### ߒߞߏ
 
-<br>
-
-## 🧭 ߊ߬ߙߊߓߎߞߊ߲ ߣߌ߫ ߋ߬ߓߎߙߋߞߊ߲ / Arabe et Hébreu
-
-ߕߊ߰ߡߊߛߌߢߍ ߞߍߙߍ߲ߞߍߙߍ߲ߠߋ߲ ߕߍ߫ ߎ߬ߥߎ߬ ߟߊ߫. ߡߜߐ߬ߥߎ߬ ߓߍ߫ ߞߟߋ߬ߣߊ ߕߜߐߥߎ߬ ߘߐ߲߫ ߞߎߡߊ ߞߐߣߐߣߊ ߝߍ߬ ߘߐߙߐ߲߫.
-
-> **Aucun signe spécial.** Les lecteurs reconnaissent les noms propres (personnes, villes, pays) uniquement grâce au **contexte** de la phrase.
-
-<br>
-
-## 🏮 ߛߌ߬ߣߌߞߊ߲ / Chinois
-
-ߞߊ߬ߟߊ߲ߛߏ ߜߊ߬ߝߍߥߎ߬ ߞߣߐ߫߸ ߎ߬ߥߎ߬ ߓߍ߫ ߛߌ߬ߙߊ ߛߊ߬ߡߊ ߞߟߋ߬ߣߊ ߕߜߐߥߎ߬ ߖߎ߬ߞߐߙߐ. ߒߞߊ ߘߏ߲߬ ߏ ߘߏ߲߬ ߛߍߓߍ߲ߠߌ ߟߊ߫߸ ߎ߬ߥߎ߬ ߓߍ߫ ߊ߬ ߘߐ߲߫ ߞߎߡߊ ߞߐߣߐߣߊ ߝߍ߬.
-
-> Dans les **manuels scolaires et textes anciens**, on **souligne** les noms propres (signe *zhuānmínghào* 专名号). Dans la vie de tous les jours, on les reconnaît par le **contexte**.
-
-<br>
-
-## 🗾 ߖ߭ߊ߬ߔߐ߲ߞߊ߲ / Japonais
-
-ߖߡߊ߬ߣߊ ߥߙߍߥߎ߬ ߕߜߐߥߎ߬ ߞߊ߬ߡߊ߸ ߎ߬ߥߎ߬ ߓߍ߫ ߛߍߓߍ߲ߠߌ ߛߎߜߎ ߥߙߍ ߞߍ߫ (⁦Katakana⁩). ߒߞߊ ߎ߬ߥߎ߬ ߦߍ߬ߙߍ ߞߊ߫ ߕߜߐߥߎ߬ ߓߍ߫ ߘߐ߲߫ ߞߎߡߊ ߞߐߣߐߣߊ ߝߍ߬.
-
-> Pour les **noms étrangers** (ex. Mali, Paris), ils utilisent un autre alphabet (*Katakana*) qui saute aux yeux. Pour les **noms japonais**, on les reconnaît par le **contexte**.
-
-<br>
-
-## 🕌 ߌ߲߬ߘߎߞߊ߲ ߣߌ߫ ߞߏ߬ߙߋߞߊ߲ / Hindi et Coréen
-
-ߛߍߓߍ߲ߘߋ߲ߓߊ ߕߍ߫ ߎ߬ߥߎ߬ ߝߍ߬. ߡߜߐ߬ߥߎ߬ ߓߍ߫ ߕߜߐߥߎ߬ ߘߐ߲߫ ߞߎߡߊ ߞߐߣߐߣߊ ߝߍ߬.
-
-> **Pas de majuscules non plus.** Comme en arabe, le **contexte** suffit pour comprendre.
-
-<br>
-
-## 🏛️ ߋ߬ߖ߭ߌߔߎߕߌ ߞߐ߬ߙߐ ߛߍߓߍ߲ߠߌ / Égypte ancienne (Hiéroglyphes)
-
-ߝߐ߬ߟߐ-ߝߐ߬ߟߐ߸ ߎ߬ߥߎ߬ ߕߎ߲߬ ߓߍ߫ ߡߊ߲߬ߛߊߥߎ߬ ߕߜߐߥߎ߬ ߟߊߡߌߣߍ ߞߊ߬ ߎ߬ߥߎ߬ ߓߌ߬ߟߊ ߞߐ߬ߟߐ߲ ߞߣߐ߫ : ߏ߬ ߦߋ߫ ߤߊߞߌߟߌߣߊ ߞߍߟߋ߲ ߧߋ߫ ߣߌ߫ `'...'` ߦߋ߫ ߹
-
-> Dans l'Égypte ancienne, on entourait le nom des rois d'un **cadre ovale** (*cartouche*) pour le distinguer du reste du texte : c'est exactement la même idée que notre **`'...'`** !
-
-<br>
+ߒߞߏ ߞߋ߬ߟߋ߲ ߕߍ߫ ߛߍߓߍ߲ߠߌ ߦߋ߫ ߡߌ߲ ߣߊ ߛߍߓߍ߲ߘߋ߲ߓߊ ߕߍ߫. ߞߊ߲ ߓߊ߬ߓߊ ߗߊ߬ߡߊ߲ ߓߍ߫ ߘߌ߬ߢߍ ߞߣߐ߫ ߡߌ߲ߠߎ߬ ߕߍ߫ ߛߍߓߍ߲ߘߋ߲ߓߊ ߞߍ߸ ߊ߲߬ ߞߊ߬ ߊ߬ ߟߊ߬ߖߍ ߎ߬ߥߎ߬ ߓߍ߫ ߕߜߐߥߎ߬ ߛߍߓߍ߲ ߗߜߏ ߡߌ߲.
 
 ---
 
-<br>
+## 1. Arabe et hébreu
 
-## ✅ ߊ߲ ߓߍ߫ ߡߎ߲߬ ߞߊ߬ߟߊ߲ ߣߌ߲߬ ߣߊ ߒߞߏ ߞߊ߬ߡߊ ؟ / Ce qu'on retient pour le N'Ko
+Ces deux écritures n'utilisent aucun signe spécial pour les noms propres. Les lecteurs reconnaissent les noms de personnes, de villes et de pays uniquement grâce au contexte de la phrase.
 
-- ✅ ߣߌ߫ ߡߜߐ߬ ߓߍ߫ ߊ߬ ߝߍ߬ ߞߊ߬ ߞߟߋ߬ߣߊ ߕߜߐ ߦߌ߬ߙߊ߸ ߛߌߙߊ ߢߎ߬ߡߊ߲ ߧߋ߫ ߞߊ߬ ߊ߬ ߟߊߡߌߣߍ ߕߊ߰ߡߊߛߌߢߍ ߝߍ߬ (ߌ߬ ߞߏ `'...'`) ߥߊ߬ߟߌ߬ߡߊ ߞߊ߬ ߊ߬ ߕߏ߬ ߞߎߡߊ ߞߐߣߐߣߊ ߞߊ߬ ߊ߬ ߦߌ߬ߙߊ.
-  *Si l'on veut marquer un nom propre, la meilleure voie est soit de l'encadrer proprement (comme **`'...'`**), soit de laisser le contexte parler — sans jamais toucher aux lettres ni aux tons.*
+---
+
+## 2. Chinois
+
+Dans la vie de tous les jours, les lecteurs chinois reconnaissent eux aussi les noms propres par le contexte. Dans les manuels scolaires et certains textes anciens, on ajoute parfois un trait sous le nom propre pour le signaler clairement aux élèves.
+
+---
+
+## 3. Japonais
+
+Pour les noms japonais, le contexte suffit. Pour les noms étrangers, comme *Mali* ou *Paris*, le japonais utilise une écriture distincte appelée *Katakana*, qui saute immédiatement aux yeux dans la phrase.
+
+---
+
+## 4. Hindi et coréen
+
+Ces deux grandes langues n'ont pas de majuscules non plus. Comme en arabe, le contexte de la phrase suffit largement pour comprendre qu'il s'agit d'un nom propre.
+
+---
+
+## 5. Égypte ancienne
+
+Dans les hiéroglyphes de l'Égypte ancienne, on entourait le nom des rois d'un cadre ovale appelé cartouche pour le distinguer du reste du texte. C'est exactement la même idée que notre proposition d'encadrer un nom propre avec **`'...'`** lorsqu'on souhaite le mettre en relief.
+
+---
+
+## 6. Ce que nous retenons pour le N'Ko
+
+Dans toutes ces traditions d'écriture, on observe la même sagesse :
+
+- Ne jamais déformer les lettres ni les tons d'une langue.
+- Laisser le contexte parler dans les textes simples de tous les jours.
+- Utiliser un encadrement discret comme **`'...'`** uniquement lorsque la clarté l'exige.
