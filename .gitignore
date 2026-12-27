@@ -1,0 +1,25 @@
+# Fichiers générés & caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Bases SQLite compilées localement ou tierces
+build/
+*.sqlite
+*.sqlite3
+*.db
+
+# Données privées / corpus tiers non redistribuables
+.dev/
+corpora/
+exports/
+raw/
+extracted/
+
+# OS & éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
