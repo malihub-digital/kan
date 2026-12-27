@@ -5,6 +5,8 @@
 [![Licence Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](./LICENSE)
 [![Licence Données & Docs: CC BY-SA 4.0](https://img.shields.io/badge/Docs%20%26%20Data-CC%20BY--SA%204.0-lightgrey.svg)](./LICENSE-DATA.md)
 
+🌐 **Portail web officiel** : [kan.malihub.digital](https://kan.malihub.digital) *(traducteur, dictionnaire, noms propres et propositions ouvertes)*
+
 ---
 
 ## Pourquoi ce projet ?
